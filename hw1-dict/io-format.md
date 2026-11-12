@@ -20,7 +20,7 @@
 пишется отдельно (п. 4) и в этом формате не нуждается.
 
 Сборка и запуск описываются в `solution.json` (образец —
-`solution.example.json`). Язык любой; для Python, например:
+`solution.json`). Язык любой; для Python, например:
 
     {"author": "Фамилия Имя", "language": "Python 3.12",
      "build": "", "run": "python3 src/main.py"}

@@ -74,7 +74,7 @@
 
 ## Что сдаётся
 
-1. Исходный код и `solution.json` (образец — `solution.example.json`).
+1. Исходный код и `solution.json` (образец — `solution.json`).
 2. Отчёт по шаблону курса (`report-template.md`).
 
 Перед сдачей прогоните проверку:
